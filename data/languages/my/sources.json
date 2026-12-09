@@ -1,0 +1,27 @@
+{
+  "tag": "my",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "id": "my-wikipedia",
+      "url": "https://my.wikipedia.org/",
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verdict": "ship",
+      "role": "encyclopedic prose; lexicon source",
+      "notes": "random article extracts; sha256 pins the retained evaluation text, fetch_corpus.py records the full download",
+      "status": "downloaded",
+      "sha256": "427605d7da237c4d4efc6fb753ee117bc35d083f513d56fb612e38724b18af52"
+    },
+    {
+      "id": "pyidaungsu-silver",
+      "url": "https://pypi.org/project/pyidaungsu/",
+      "license": "mit",
+      "verdict": "eval",
+      "role": "silver segmentation labels; evaluation only, never shipped",
+      "status": "downloaded"
+    }
+  ],
+  "gold_dev_sha256": "4014a55985754d6ea8ea790727f8b765431ccd284a78509e78fe92e7bfd5e0e4",
+  "gold_sha256": "a12ef7075b116b6bce2e6448016a28d34fbae73b6c018b85e3ff3aa692bd089c"
+}
