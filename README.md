@@ -19,7 +19,7 @@ General capability stays in `Nexaloid` (core, pack builder, quality gate) and
   (error reduction 0.904), merge ratio 0.016.
 - **Not released.** A 54-sentence silver test split and a 791-entry lexicon are a
   smoke test, not a quality claim. The pack stays a pilot until a human-reviewed split
-  exists and the corpus is larger.
+  exists and the corpus is larger; the pilot snapshot is tagged `pilot-v0.1.0`.
 
 ## Build and verify
 
