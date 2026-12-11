@@ -17,9 +17,28 @@ General capability stays in `Nexaloid` (core, pack builder, quality gate) and
 - **Pack**: builds for `my` (NFC, no case folding) and passes the L1 gate against the
   silver reference: **boundary F1 0.936** vs the cluster baseline **0.332**
   (error reduction 0.904), merge ratio 0.016.
-- **Not released.** A 54-sentence silver test split and a 791-entry lexicon are a
-  smoke test, not a quality claim. The pack stays a pilot until a human-reviewed split
-  exists and the corpus is larger; the pilot snapshot is tagged `pilot-v0.1.0`.
+- **Released**: `v0.1.0` (`releases/pack-my`, 791 entries). A 54-sentence silver test
+  split and a 791-entry lexicon are a smoke test, not a quality claim, so this is a
+  pilot release: the pack ships with its provenance and gate result.
+
+## Get the pack
+
+The released pack is a GitHub release, not a package:
+
+```powershell
+gh release download v0.1.0 --repo Nexaloid/NexaloidMyanmar --pattern "*.zip" --dir pack-my
+Expand-Archive pack-my/nexaloid-pack-my-0.1.0.zip -DestinationPath pack-my/0.1.0
+```
+
+```python
+from nexaloid import Tokenizer
+
+tokenizer = Tokenizer(language="my")
+tokenizer.load_language_pack("pack-my/0.1.0")
+```
+
+`https://github.com/Nexaloid/NexaloidMyanmar/releases/latest/download/nexaloid-pack-my-0.1.0.zip`
+always resolves to the newest pack.
 
 ## Build and verify
 

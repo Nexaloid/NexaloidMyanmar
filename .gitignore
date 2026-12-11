@@ -1,6 +1,9 @@
 # Raw downloads and generated artifacts.
 data/languages/my/raw/
-releases/pack-my/
+
+# Generated pack artifacts: rebuildable, SHA recorded in releases/pack-my/manifest.json
+releases/pack-my/lexicon.nxdict
+releases/pack-my/pack.json
 releases/*.zip
 
 __pycache__/

@@ -1,0 +1,30 @@
+{
+  "schema": "nexaloid.language_pack.manifest.v1",
+  "tag": "my",
+  "version": "0.1.0",
+  "pack": {
+    "tag": "my",
+    "version": "0.1.0",
+    "dict": "lexicon.nxdict",
+    "dict_sha256": "50a29ba01adbbf6f88059dce70bdec4cb0433c13e245540d718816dbcb0f8822"
+  },
+  "lexicon": {
+    "path": "data/languages/my/derived/my_lexicon.tsv",
+    "entries": 791,
+    "sha256": "bdc300a2f775ae15be7200d4d896440360269b0690ea54e6c7643db022f6bf81"
+  },
+  "gold": {
+    "dev": {
+      "path": "data/languages/my/gold/dev.jsonl",
+      "sha256": "4014a55985754d6ea8ea790727f8b765431ccd284a78509e78fe92e7bfd5e0e4"
+    },
+    "test": {
+      "path": "data/languages/my/gold/test.jsonl",
+      "sha256": "a12ef7075b116b6bce2e6448016a28d34fbae73b6c018b85e3ff3aa692bd089c"
+    }
+  },
+  "licenses": [
+    "my-wikipedia: CC BY-SA 4.0, attribution + share-alike, lexicon and pack source",
+    "pyidaungsu-silver: MIT, evaluation labels only, not shipped"
+  ]
+}
